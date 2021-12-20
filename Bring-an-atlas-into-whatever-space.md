@@ -6,6 +6,7 @@ Ingredients:
 
 Tools:
 ANTs
+
 Step1. 
   antsRegistrationSyN.sh -d 3 -f PET.nii -m atlas.nii -o atlas_to_template_ -t a -j 1 -p f 
 
