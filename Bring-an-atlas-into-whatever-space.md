@@ -1,4 +1,5 @@
-recipe #1 (if you don't have anatomy)
+recipe #1 (if you don't have anatomy).
+
 Ingredients:
 1. Atlas image (with labels)
 2. Template
