@@ -13,4 +13,5 @@ Step1.
 Step2. 
   antsApplyTransforms -d 3 -i atlas.nii  -o atlas_on_mni_template.nii.gz -t atlas_to_template_0GenericAffine.mat -n GenericLabel --verbose -r PET.nii
 
-there is only one problem left - all labels are +1
+for some reason, all label with have -1 to their value. so do:
+fslmaths atlas_on_mni_template.nii.gz -add 1 atlas_on_mni_template.nii.gz
