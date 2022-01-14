@@ -19,7 +19,7 @@
         `${INPUTDIR}/*.nii >command.txt`
 
 2. run the command and create the next bash file with jobs to submit to the server.
-it should be like this:
+it should be something like this:
 
 `#!/bin/bash`
 
