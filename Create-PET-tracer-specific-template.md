@@ -28,7 +28,7 @@ it should be like this:
  `export wdir='/{your working directory}/'`
  `cd $wdir`
 
-`{paste your command.txt content from the previous}`
+`{paste your command.txt content from the previous step}`
 
 `OUT=$?`
 `if [ $OUT -eq 0 ];then`
