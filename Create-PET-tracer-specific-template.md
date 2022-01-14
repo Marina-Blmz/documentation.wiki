@@ -25,8 +25,8 @@ echo antsMultivariateTemplateConstruction2.sh \
 it should be like this:
 `!/bin/bash
 
-# INFO: MB_001
-# Activity: template creation
+ # INFO: MB_001
+ # Activity: template creation
 export wdir='/{your working directory}/'
 cd $wdir
 
@@ -45,3 +45,5 @@ fi
 
 3. submit to the cluster:
 qsub -q matlab.q -e /{your working directory}/error.txt -o /{your working directory}/output.txt /{your working directory}/template_construction_jobs.sh
+
+`qsub -q matlab.q -e /{your working directory}/error.txt -o /{your working directory}/output.txt /{your working directory}/template_construction_jobs.sh`
