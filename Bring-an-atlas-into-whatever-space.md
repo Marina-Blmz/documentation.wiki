@@ -11,5 +11,5 @@ Step1.
   antsRegistrationSyN.sh -d 3 -f PET.nii -m atlas.nii -o atlas_to_template_ -t a -j 1 -p f 
 
 Step2. 
-  antsApplyTransforms -d 3 -i atlas.nii  -o atlas_on_mni_template.nii.gz -t atlas_to_template_0GenericAffine.mat -n BSpline --verbose -r PET.nii
+  antsApplyTransforms -d 3 -i atlas.nii  -o atlas_on_mni_template.nii.gz -t atlas_to_template_0GenericAffine.mat -n GenericLabel --verbose -r PET.nii
 
