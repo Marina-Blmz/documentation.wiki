@@ -120,3 +120,13 @@ run the following script:
 `Please see post installation instructions at `
   `$antsBuildInstructions`
 `"`
+
+
+at the add add to your profile this:
+
+#ANTS path
+
+ANTSPATH=/Users/marina.bluma/ANTs/install/bin
+PATH=${ANTSPATH}:${PATH}
+
+export ITK_GLOBAL_DEFAULT_NUMBER_OF_THREADS=10
