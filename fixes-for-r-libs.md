@@ -1,4 +1,4 @@
-# error with package `venneuler` on MACos
+## error with package `venneuler` on MACos
 
 `library(venneuler)
 Loading required package: rJava
@@ -16,8 +16,7 @@ In addition: Warning messages:
   running command '/usr/libexec/java_home' had status 1
 3: In fun(libname, pkgname) :
   Cannot find JVM library 'NA/lib/server/libjvm.dylib'
-Install Java and/or check JAVA_HOME (if in doubt, do NOT set it, it will be detected)
-`
+Install Java and/or check JAVA_HOME (if in doubt, do NOT set it, it will be detected)`
 
 # solution:
 1. downloading Java from: 
