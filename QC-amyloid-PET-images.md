@@ -1,0 +1,1 @@
+https://www.notion.so/QC-images-20f3c248a026806888f6f84567d75366?source=copy_link
